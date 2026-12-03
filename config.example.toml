@@ -1,0 +1,22 @@
+# Ham Radio Lookup searches this file. Paths are relative to this file.
+
+engine = "sqlite"
+# sqlite_path = "~/Library/Application Support/Ham Radio Query/licenses.sqlite"
+license_site = "fcc"   # fcc, qrz, or radioid
+title_case = true
+statuses = ["A"]       # A C E L P T X. An empty list matches every status.
+classes = ["A", "E", "G", "N", "P", "T"]  # An empty list matches every class.
+
+[mysql]
+host = "127.0.0.1"
+port = 3306
+database = "fcc"
+username = "fccuser"
+password = "fccuser"
+
+[postgres]
+host = "127.0.0.1"
+port = 5432
+database = "fcc"
+username = "fccuser"
+password = "fccuser"
